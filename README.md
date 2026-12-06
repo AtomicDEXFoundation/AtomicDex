@@ -2,7 +2,7 @@
 # AtomicDEX Wallet
 
 <p align="center">
-  <img src="AtomicDEX.webp" alt="AtomicDEX Wallet Logo" width="220">
+  <img src="atomicdex.jpg" alt="AtomicDEX Wallet Logo" width="220">
 </p>
 
 <h3 align="center">Your Assets. Your Freedom. Your Decentralized Future.</h3>
