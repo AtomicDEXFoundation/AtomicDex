@@ -1,6 +1,3 @@
-
-# AtomicDEX Wallet
-
 <p align="center">
   <img src="atomicdex.jpg" alt="AtomicDEX Wallet Logo" width="220">
 </p>
@@ -30,65 +27,41 @@
 
 ---
 
+
 ## 📥 Download AtomicDEX Wallet
 
 <p align="center">
   Choose your operating system and download the latest version of AtomicDEX Wallet.
 </p>
 
-<br>
-
 <table align="center" width="85%">
   <tr>
     <td align="center" width="33%">
-      <br>
-      <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
-        <img src="https://img.shields.io/badge/WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-      </a>
-      <br><br><br>
+      <img src="https://img.shields.io/badge/WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
       <h2>Windows</h2>
       <p>64-bit Desktop</p>
-      <br><br><br><br>
       <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
-        <img src="https://img.shields.io/badge/⬇_DOWNLOAD-555555?style=for-the-badge" alt="Download">
-        <img src="https://img.shields.io/badge/WINDOWS-0078D6?style=for-the-badge" alt="Windows">
+        <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows">
       </a>
-      <br><br>
     </td>
     <td align="center" width="33%">
-      <br>
-      <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
-        <img src="https://img.shields.io/badge/APPLE-999999?style=for-the-badge&logo=apple&logoColor=white" alt="Apple">
-      </a>
-      <br><br><br>
+      <img src="https://img.shields.io/badge/APPLE-999999?style=for-the-badge&logo=apple&logoColor=white" alt="Apple">
       <h2>macOS</h2>
       <p>Desktop Edition</p>
-      <br><br><br><br>
       <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
-        <img src="https://img.shields.io/badge/⬇_DOWNLOAD-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download">
-        <img src="https://img.shields.io/badge/MACOS-333333?style=for-the-badge" alt="macOS">
+        <img src="https://img.shields.io/badge/DOWNLOAD-MACOS-333333?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS">
       </a>
-      <br><br>
     </td>
     <td align="center" width="33%">
-      <br>
-      <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
-        <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-      </a>
-      <br><br><br>
+      <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
       <h2>Linux</h2>
       <p>Desktop Edition</p>
-      <br><br><br><br>
       <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
-        <img src="https://img.shields.io/badge/⬇_DOWNLOAD-555555?style=for-the-badge&logo=linux&logoColor=white" alt="Download">
-        <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge" alt="Linux">
+        <img src="https://img.shields.io/badge/DOWNLOAD-LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download Linux">
       </a>
-      <br><br>
     </td>
   </tr>
 </table>
-
-<br>
 
 <p align="center">
   <b>All downloads are available through the official GitHub Releases page.</b>
@@ -182,7 +155,7 @@ Please refer to the repository's LICENSE file for licensing information.
 ---
 
 <p align="center">
-  <img src="AtomicDEX.webp" alt="AtomicDEX Wallet" width="150">
+  <img src="atomicdex.jpg" alt="AtomicDEX Wallet" width="150">
 </p>
 
 <h3 align="center">AtomicDEX Wallet</h3>
