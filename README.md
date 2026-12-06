@@ -40,7 +40,7 @@
       <img src="https://img.shields.io/badge/WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
       <h2>Windows</h2>
       <p>64-bit Desktop</p>
-      <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
+      <a href="https://github.com/AtomicDEXFoundation/AtomicDex/releases/download/0.86.2/AtomicDex-0.86.2-setup.exe">
         <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows">
       </a>
     </td>
@@ -48,7 +48,7 @@
       <img src="https://img.shields.io/badge/APPLE-999999?style=for-the-badge&logo=apple&logoColor=white" alt="Apple">
       <h2>macOS</h2>
       <p>Desktop Edition</p>
-      <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
+      <a href="https://github.com/AtomicDEXFoundation/AtomicDex/releases/download/0.86.2/AtomicDex-0.86.2.AppImage">
         <img src="https://img.shields.io/badge/DOWNLOAD-MACOS-333333?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS">
       </a>
     </td>
@@ -56,7 +56,7 @@
       <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
       <h2>Linux</h2>
       <p>Desktop Edition</p>
-      <a href="https://github.com/AtomicDEXFoundation/AtomicDEX/releases">
+      <a href="https://github.com/AtomicDEXFoundation/AtomicDex/releases/download/0.86.2/AtomicDex-0.86.2.dmg">
         <img src="https://img.shields.io/badge/DOWNLOAD-LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download Linux">
       </a>
     </td>
